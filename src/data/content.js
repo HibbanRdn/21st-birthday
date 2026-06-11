@@ -37,15 +37,15 @@ export const birthdayContent = {
       title: 'yang ini adem',
       label: 'chapter 03',
       caption:
-        'Nggak semua hal harus rame. Kadang cukup foto sederhana, kamu nyender dikit, dan aku yang diam-diam bersyukur.',
+        'Nggak semua hal harus rame. Kadang cukup foto sederhana, kamu nyender dikit, dan aku yang diam-diam bersyukur (eak).',
       image: '/images/memories/memory-03.jpeg',
       alt: 'foto berdua yang terasa hangat',
     },
     {
-      title: 'mau main? akhirnya jadi juga',
+      title: 'foto nggak niat yang gemes',
       label: 'birthday quest',
       caption:
-        'Dari wacana sampai akhirnya ada foto juga. Klasik kita, tapi tetap aku suka.',
+        'Ini tipe foto yang mungkin menurut kamu biasa aja, tapi aku suka. random, agak nggak siap, tapi malah gemes.',
       image: '/images/memories/memory-04.jpeg',
       alt: 'foto berdua saat main',
     },
@@ -77,8 +77,8 @@ export const birthdayContent = {
     {
       src: '/images/memories/memory-04.jpeg',
       alt: 'foto berdua saat main',
-      title: 'mau main? akhirnya jadi juga',
-      caption: 'Dari wacana, bingung mau ngapain, sampai akhirnya ada foto. Sederhana, tapi aku suka.',
+      title: 'bukan foto serius',
+      caption: 'Nggak harus foto yang niat banget buat aku suka. kadang yang random begini malah paling kerasa kamu.',
     },
     {
       src: '/images/memories/memory-05.jpeg',
