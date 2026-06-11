@@ -95,11 +95,11 @@ export const birthdayContent = {
   ],
   loveLetter: {
     eyebrow: 'surat digital dari aku, agak malu tapi yaudah',
-    title: 'Sap, happy 21st birthday yaa.',
+    title: 'Sayang, happy 21st birthday yaa.',
     paragraphs: [
       'Kayaknya baru kemarin kamu bilang mau dibuatin sesuatu yang pakai keahlian anak teknik informatika. Sekarang aku beneran bikin ini, walaupun sambil sok-sokan ngerti desain romantis.',
       'Aku nggak mau nulis yang terlalu alay, nanti kamu geli sendiri. Tapi aku beneran seneng bisa ada di hidup kamu. Seneng sama randomnya kamu, manjanya kamu, bete-bete kecilnya kamu, sampai hal-hal kecil yang kadang cuma kita yang ngerti.',
-      'Sap, aku tau kamu sering jadi Ginda yang kuat di rumah. Kakak perempuan yang kelihatan siap, yang berusaha bisa, yang kadang capek tapi tetap jalan aja. Tapi kalau sama aku, kamu nggak harus selalu sok kuat ya.',
+      'Sayang, aku tau kamu sering jadi Ginda yang kuat di rumah. Kakak perempuan yang kelihatan siap, yang berusaha bisa, yang kadang capek tapi tetap jalan aja. Tapi kalau sama aku, kamu nggak harus selalu sok kuat ya.',
       'Kamu boleh manja, boleh cerita, boleh minta disayang lebih banyak. Aku suka semua versi kamu, termasuk versi Ginda yang pengen dimanja.',
       'Aku juga suka foto-foto kecil kita yang kadang nggak proper-proper amat, tapi entah kenapa rasanya kita banget. Ada yang random, ada yang soft, ada yang sambil makan, semuanya bikin aku mikir kalau aku seneng banget punya kamu.',
       'Semoga umur 21 ini baik banget sama kamu. Semoga kamu makin sayang sama diri sendiri, makin banyak ketawanya, dan tetap jadi Saffa yang aku gemesin. Aku sayang kamu, tapi versi yang tidak terlalu lebay biar kamu nggak geli.',
